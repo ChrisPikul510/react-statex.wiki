@@ -8,3 +8,9 @@ Actions are the intent part to the state management. When you want to modify the
 
 ## Reducers
 Reducers are the functional part to the state management. They are functions fed the current state, and the action properties. They return the new modified state (or part thereof). They _bind_ themselves to the action key's. When using the slice mode in statex, this allows multiple reducers to handle actions in their own way, regardless to what other reducers are doing. Meaning: one action can affect multiple parts of the state.
+
+## General Flow
+ * An action is dispatched using a _key_ and optionally paramaters. (ie. key = 'ACTION_KEY')
+ * State Manager informs all reducers listening for that key of the action
+ * The reducers, using the action information if provided, modify the state and return it to the State Manager
+ * State Manager updates the global state, and tells all the components relying on it.
