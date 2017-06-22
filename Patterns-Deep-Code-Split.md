@@ -1,6 +1,6 @@
 There's plenty of different ways to build your app. This is just a list of suggestions, or different ways I figure you can use this...
 
-## Deep Codes-Split
+## Deep Code Split
 The original way I learned redux was to break actions, reducers, and state all apart. You can do this as well. Consider this file structure:
  * src/
    * actions/
